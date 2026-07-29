@@ -1,14 +1,14 @@
 // ----- 1. catalogo de productos
 const PRODUCTS = [
-  { id: 1,  name: "Game Boy Advance SP",     unit: "unidad", price: 45.00,  emoji: "🎮", category: "retro",       stock: 12 },
-  { id: 2,  name: "Game Boy Color",          unit: "unidad", price: 35.00,  emoji: "🕹️", category: "retro",       stock: 15 },
-  { id: 3,  name: "Cartucho Pokémon Rojo Fuego", unit: "unidad", price: 15.00, emoji: "📀", category: "retro",   stock: 20 },
-  { id: 4,  name: "Cargador Game Boy Advance", unit: "unidad", price: 8.00,  emoji: "🔌", category: "retro",      stock: 30 },
+  { id: 1,  name: "Game Boy Advance SP",     unit: "unidad", price: 45.00,  image:"https://m.media-amazon.com/images/I/41ZYrAnQubL.jpg" , category: "retro",       stock: 12 },
+  { id: 2,  name: "Game Boy Color",          unit: "unidad", price: 35.00,  image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPbm5KLF7qofK_eKqKPSLbBrdadznZG5K9s70NJyo1Jw&s=10", category: "retro",       stock: 15 },
+  { id: 3,  name: "Cartucho Pokémon Rojo Fuego", unit: "unidad", price: 15.00, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-Xpar-F1Ecf19KNfMcI2CFhlpU2bzOtstZQLprGlV2w&s", category: "retro",   stock: 20 },
+  { id: 4,  name: "Cargador Game Boy Advance", unit: "unidad", price: 8.00, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2l3o7zQ0xiJDfMEbGLJtSr3tN14wxmj80j_w_U9OkTA&s=10" , category: "retro",      stock: 30 },
 
-  { id: 5,  name: "Nintendo Switch OLED",     unit: "unidad", price: 349.00, emoji: "🎮", category: "nintendo",   stock: 10 },
-  { id: 6,  name: "Nintendo Switch Lite",     unit: "unidad", price: 199.00, emoji: "🎮", category: "nintendo",   stock: 14 },
-  { id: 7,  name: "Nintendo DS Lite",         unit: "unidad", price: 60.00,  emoji: "🕹️", category: "nintendo",   stock: 18 },
-  { id: 8,  name: "Mario Kart 8 Deluxe",      unit: "unidad", price: 59.00,  emoji: "📀", category: "nintendo",   stock: 22 },
+  { id: 5,  name: "Nintendo Switch OLED",     unit: "unidad", price: 349.00, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgyaINXcEAxSpe6idP76JrIDIy_l01aTklPCDOehOSig&s", category: "nintendo",   stock: 10 },
+  { id: 6,  name: "Nintendo Switch Lite",     unit: "unidad", price: 199.00, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHNiQqkdXsxpdf0ms9Y99mpWz0_KkOMQRU1LqU047XSA&s=10", category: "nintendo",   stock: 14 },
+  { id: 7,  name: "Nintendo DS Lite",         unit: "unidad", price: 60.00, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrtFxw_tpx7fW_21T18OswZnJq_VAJbUnbLbS3p342Hw&s=10" , category: "nintendo",   stock: 18 },
+  { id: 8,  name: "Mario Kart 8 Deluxe",      unit: "unidad", price: 59.00,  image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAnltUCShdWNz-pErBuBb2UBjiFrBXnnygA1riy8gq0w&s=10", category: "nintendo",   stock: 22 },
 
   { id: 9,  name: "PlayStation 5",            unit: "unidad", price: 499.00, emoji: "🎮", category: "playstation", stock: 8  },
   { id: 10, name: "PlayStation 4 Slim",       unit: "unidad", price: 249.00, emoji: "🎮", category: "playstation", stock: 12 },
@@ -90,7 +90,7 @@ function renderProducts() {
     col.innerHTML = `
       <div class="product-card">
         <span class="stock-badge">${p.stock} disp.</span>
-        <div class="product-emoji">${p.emoji}</div>
+        <div class="product-image"> <img src="${p.image}" alt="${p.name}"></div>
         <div class="product-name">${p.name}</div>
         <div class="product-unit">Por ${p.unit}</div>
         <div class="price-tag">${p.price.toFixed(2)}</div>

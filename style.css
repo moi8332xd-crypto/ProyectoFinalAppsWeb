@@ -194,6 +194,24 @@ h1, h2, .brand-title, .cart-summary strong {
 .products-section { padding: 2rem 0 3rem; }
 .result-count { color: #6b6b60; font-size: .9rem; }
 
+/* ===== IMÁGENES DE PRODUCTOS ===== */
+.product-image {
+  background: var(--market-cream);
+  border-radius: 10px;
+  height: 180px;
+  padding: 10px;
+  margin-bottom: .7rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.product-image img {
+  max-width: 100%;
+  max-height: 160px;
+  object-fit: contain;
+}
 .product-card {
   background: #fff;
   border-radius: var(--radius-card);
