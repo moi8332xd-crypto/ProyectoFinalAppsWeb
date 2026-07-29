@@ -339,23 +339,22 @@ h1, h2, .brand-title, .cart-summary strong {
 #cartPanel { width: 380px; }
 .offcanvas-title { color: var(--market-green-dark); }
 
-.cart-item {
-  display: flex;
-  gap: .7rem;
-  align-items: center;
-  padding: .7rem 0;
-  border-bottom: 1px dashed #dcd6c6;
-}
-.cart-item-emoji {
-  font-size: 1.6rem;
-  background: var(--market-cream);
-  border-radius: 8px;
+.cart-item-image {
   width: 46px;
   height: 46px;
+  background: var(--market-cream);
+  border-radius: 8px;
   display: flex;
   align-items: center;
   justify-content: center;
+  overflow: hidden;
   flex-shrink: 0;
+}
+
+.cart-item-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
 }
 .cart-item-name { font-weight: 600; font-size: .92rem; margin-bottom: .1rem; }
 .cart-item-price { font-family: 'Space Mono', monospace; font-size: .82rem; color: var(--market-tomato); }

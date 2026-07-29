@@ -10,25 +10,25 @@ const PRODUCTS = [
   { id: 7,  name: "Nintendo DS Lite",         unit: "unidad", price: 60.00, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrtFxw_tpx7fW_21T18OswZnJq_VAJbUnbLbS3p342Hw&s=10" , category: "nintendo",   stock: 18 },
   { id: 8,  name: "Mario Kart 8 Deluxe",      unit: "unidad", price: 59.00,  image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAnltUCShdWNz-pErBuBb2UBjiFrBXnnygA1riy8gq0w&s=10", category: "nintendo",   stock: 22 },
 
-  { id: 9,  name: "PlayStation 5",            unit: "unidad", price: 499.00, emoji: "🎮", category: "playstation", stock: 8  },
-  { id: 10, name: "PlayStation 4 Slim",       unit: "unidad", price: 249.00, emoji: "🎮", category: "playstation", stock: 12 },
-  { id: 11, name: "Control DualSense",        unit: "unidad", price: 69.00,  emoji: "🕹️", category: "playstation", stock: 25 },
-  { id: 12, name: "God of War Ragnarök",      unit: "unidad", price: 49.00,  emoji: "📀", category: "playstation", stock: 20 },
+  { id: 9,  name: "PlayStation 5",            unit: "unidad", price: 499.00, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRh32ASgewLHanNSnQvdxxQB-WMWDDqJ0ykRg7QOrgV6g&s=10", category: "playstation", stock: 8  },
+  { id: 10, name: "PlayStation 4 Slim",       unit: "unidad", price: 249.00, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTP-3C7-jkrRgsZGCRZ2YV-seEYXjQ8d-TGLqnGYgThFw&s=10  ", category: "playstation", stock: 12 },
+  { id: 11, name: "Control DualSense",        unit: "unidad", price: 69.00,  image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ2YS23Q4thLYuN2KnzUMssmuAVOqjuJoAKzsLNlCmRA&s=10", category: "playstation", stock: 25 },
+  { id: 12, name: "God of War Ragnarök",      unit: "unidad", price: 49.00,  image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTb6HFhO_dtHr0x2SjVDEbrs_MuRnbkNPwCl4UovQA_EA&s=10", category: "playstation", stock: 20 },
 
-  { id: 13, name: "Xbox Series X",            unit: "unidad", price: 499.00, emoji: "🎮", category: "xbox",       stock: 9  },
-  { id: 14, name: "Xbox Series S",            unit: "unidad", price: 299.00, emoji: "🎮", category: "xbox",       stock: 13 },
-  { id: 15, name: "Control Xbox Wireless",    unit: "unidad", price: 59.00,  emoji: "🕹️", category: "xbox",       stock: 24 },
-  { id: 16, name: "Halo Infinite",            unit: "unidad", price: 49.00,  emoji: "📀", category: "xbox",       stock: 18 },
+  { id: 13, name: "Xbox Series X",            unit: "unidad", price: 499.00, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7DoXzbKN7Jay_EcywmqsmCcAuq1RC7TCYuVWID28jVw&s=10", category: "xbox",       stock: 9  },
+  { id: 14, name: "Xbox Series S",            unit: "unidad", price: 299.00, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRG-f2VQ2Cyrtrf0qdX006sNE57R2-KpYDRB2jb4iopog&s=10", category: "xbox",       stock: 13 },
+  { id: 15, name: "Control Xbox Wireless",    unit: "unidad", price: 59.00,  image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmoyRz2QzwTcI4b4xHRsrisc6vYBKqgWlCAT1vaOi1zw&s=10", category: "xbox",       stock: 24 },
+  { id: 16, name: "Halo Infinite",            unit: "unidad", price: 49.00,  image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWr-EuSAQYyrKu0eEuiXUUzNXiGCXES_BxVIUwpZFkQQ&s=10", category: "xbox",       stock: 18 },
 
-  { id: 17, name: "Control Pro Switch",       unit: "unidad", price: 69.00,  emoji: "🕹️", category: "controles",  stock: 20 },
-  { id: 18, name: "Control PS4 DualShock",    unit: "unidad", price: 49.00,  emoji: "🕹️", category: "controles",  stock: 22 },
-  { id: 19, name: "Control Xbox One",         unit: "unidad", price: 39.00,  emoji: "🕹️", category: "controles",  stock: 26 },
-  { id: 20, name: "Volante para consola",     unit: "unidad", price: 89.00,  emoji: "🏎️", category: "controles",  stock: 10 },
+  { id: 17, name: "Control Pro Switch",       unit: "unidad", price: 69.00,  image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTW36wVLgfhiADoUMf4knKAsZgnhhIKRdrnNMr1sLmGTg&s=10", category: "controles",  stock: 20 },
+  { id: 18, name: "Control PS4 DualShock",    unit: "unidad", price: 49.00,  image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdd_A6-aka8UZ9GSEK3MH9SEpPkeqmln5bnfmNyrGvDg&s=10", category: "controles",  stock: 22 },
+  { id: 19, name: "Control Xbox One",         unit: "unidad", price: 39.00,  image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6AhX0uX0GSyE8ZAyxdpaNEjhDHXrMuJTnP6uGCTbNkg&s=10", category: "controles",  stock: 26 },
+  { id: 20, name: "Volante para consola",     unit: "unidad", price: 89.00,  image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSE95gt-AuFiqbTRdTnpxCV8b2o9AMeOb2wygTFqI4Ng&s=10", category: "controles",  stock: 10 },
 
-  { id: 21, name: "Memory Card 128 GB",       unit: "unidad", price: 19.00,  emoji: "💾", category: "accesorios", stock: 40 },
-  { id: 22, name: "Cable HDMI 2.1",           unit: "unidad", price: 12.00,  emoji: "🔌", category: "accesorios", stock: 45 },
-  { id: 23, name: "Base de carga dual",       unit: "unidad", price: 25.00,  emoji: "🔋", category: "accesorios", stock: 28 },
-  { id: 24, name: "Funda protectora portátil", unit: "unidad", price: 15.00, emoji: "🎒", category: "accesorios", stock: 32 },
+  { id: 21, name: "Memory Card 128 GB",       unit: "unidad", price: 19.00,  image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5mYOZmiYwft6ap97Q7FLwdwaSrMeknKXKsoQLT8Rj2w&s=10", category: "accesorios", stock: 40 },
+  { id: 22, name: "Cable HDMI 2.1",           unit: "unidad", price: 12.00,  image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRj6RD4plm4BF_SDHQ9IOGxcPwnJ5s2EeN5a-dPFDLq6g&s=10", category: "accesorios", stock: 45 },
+  { id: 23, name: "Base de carga dual",       unit: "unidad", price: 25.00,  image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyKQ_cXk1Gjm8GlNksomIWSx61TR-IJ9LOZVHmtoWoog&s", category: "accesorios", stock: 28 },
+  { id: 24, name: "Funda protectora portátil", unit: "unidad", price: 15.00, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2wdmc8nKfLJzEpYHn1Guuy1hpXGoGcgSQAmWsl4y3sQ&s=10 ", category: "accesorios", stock: 32 },
 ];
 
 const CATEGORY_LABELS = {
@@ -145,7 +145,7 @@ function addToCart(productId) {
   cart[productId] = (cart[productId] || 0) + 1;
   saveCart();
   renderCart();
-  showToast(`${product.emoji} ${product.name} agregado al carrito`);
+  showToast(`${product.name} agregado al carrito`);
 }
 
 function changeQty(productId, delta) {
@@ -189,7 +189,10 @@ function renderCart() {
     const row = document.createElement("div");
     row.className = "cart-item";
     row.innerHTML = `
-      <div class="cart-item-emoji">${product.emoji}</div>
+       <div class="cart-item-image">
+          <img src="${product.image}" alt="${product.name}">
+      </div>
+
       <div class="flex-grow-1">
         <div class="cart-item-name">${product.name}</div>
         <div class="cart-item-price">$${lineTotal.toFixed(2)}</div>
