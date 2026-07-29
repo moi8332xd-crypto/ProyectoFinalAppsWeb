@@ -388,10 +388,42 @@ h1, h2, .brand-title, .cart-summary strong {
 }
 .checkout-btn:hover { background: #b32d38; color: #fff; }
 
-.market-footer {
-  background: var(--market-green-dark);
-  color: rgba(247,242,231,.7);
-  font-size: .85rem;
+/* ===== FOOTER ===== */
+
+.market-footer{
+    background: var(--market-green-dark);
+    color: var(--market-cream);
+    padding: 2.5rem 0 1rem;
+}
+
+.market-footer h5{
+    color: var(--market-yellow);
+    font-family: 'Fraunces', serif;
+    margin-bottom: 1rem;
+}
+
+.market-footer p{
+    color: rgba(255,255,255,.75);
+    margin-bottom: .5rem;
+}
+
+.market-footer a{
+    color: var(--market-cream);
+    text-decoration: none;
+    transition: .3s;
+}
+
+.market-footer a:hover{
+    color: var(--market-yellow);
+}
+
+.market-footer hr{
+    border-color: rgba(255,255,255,.2);
+    margin: 1.5rem 0 1rem;
+}
+
+.market-footer i{
+    margin-right: .4rem;
 }
 
 #addToast { background: var(--market-green-dark); color: #fff; }
