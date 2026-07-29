@@ -1,44 +1,43 @@
-
 // ----- 1. catalogo de productos
 const PRODUCTS = [
-  { id: 1,  name: "Tomate riñón",        unit: "libra",   price: 0.75, emoji: "🍅", category: "frutas",    stock: 40 },
-  { id: 2,  name: "Manzana roja",        unit: "libra",   price: 0.90, emoji: "🍎", category: "frutas",    stock: 35 },
-  { id: 3,  name: "Banano",              unit: "libra",   price: 0.40, emoji: "🍌", category: "frutas",    stock: 60 },
-  { id: 4,  name: "Papa chola",          unit: "libra",   price: 0.55, emoji: "🥔", category: "frutas",    stock: 50 },
-  { id: 5,  name: "Cebolla paiteña",     unit: "libra",   price: 0.65, emoji: "🧅", category: "frutas",    stock: 30 },
-  { id: 6,  name: "Aguacate",            unit: "unidad",  price: 0.60, emoji: "🥑", category: "frutas",    stock: 25 },
+  { id: 1,  name: "Game Boy Advance SP",     unit: "unidad", price: 45.00,  emoji: "🎮", category: "retro",       stock: 12 },
+  { id: 2,  name: "Game Boy Color",          unit: "unidad", price: 35.00,  emoji: "🕹️", category: "retro",       stock: 15 },
+  { id: 3,  name: "Cartucho Pokémon Rojo Fuego", unit: "unidad", price: 15.00, emoji: "📀", category: "retro",   stock: 20 },
+  { id: 4,  name: "Cargador Game Boy Advance", unit: "unidad", price: 8.00,  emoji: "🔌", category: "retro",      stock: 30 },
 
-  { id: 7,  name: "Leche entera",        unit: "litro",   price: 1.10, emoji: "🥛", category: "lacteos",   stock: 45 },
-  { id: 8,  name: "Queso fresco",        unit: "500 g",   price: 3.20, emoji: "🧀", category: "lacteos",   stock: 20 },
-  { id: 9,  name: "Yogurt natural",      unit: "1 L",     price: 2.10, emoji: "🍦", category: "lacteos",   stock: 18 },
-  { id: 10, name: "Mantequilla",         unit: "250 g",   price: 1.80, emoji: "🧈", category: "lacteos",   stock: 22 },
+  { id: 5,  name: "Nintendo Switch OLED",     unit: "unidad", price: 349.00, emoji: "🎮", category: "nintendo",   stock: 10 },
+  { id: 6,  name: "Nintendo Switch Lite",     unit: "unidad", price: 199.00, emoji: "🎮", category: "nintendo",   stock: 14 },
+  { id: 7,  name: "Nintendo DS Lite",         unit: "unidad", price: 60.00,  emoji: "🕹️", category: "nintendo",   stock: 18 },
+  { id: 8,  name: "Mario Kart 8 Deluxe",      unit: "unidad", price: 59.00,  emoji: "📀", category: "nintendo",   stock: 22 },
 
-  { id: 11, name: "Pan de sal",          unit: "unidad",  price: 0.15, emoji: "🥖", category: "panaderia", stock: 100 },
-  { id: 12, name: "Pan integral",        unit: "unidad",  price: 0.25, emoji: "🍞", category: "panaderia", stock: 40 },
-  { id: 13, name: "Tortillas de maíz",   unit: "paquete", price: 1.30, emoji: "🫓", category: "panaderia", stock: 24 },
+  { id: 9,  name: "PlayStation 5",            unit: "unidad", price: 499.00, emoji: "🎮", category: "playstation", stock: 8  },
+  { id: 10, name: "PlayStation 4 Slim",       unit: "unidad", price: 249.00, emoji: "🎮", category: "playstation", stock: 12 },
+  { id: 11, name: "Control DualSense",        unit: "unidad", price: 69.00,  emoji: "🕹️", category: "playstation", stock: 25 },
+  { id: 12, name: "God of War Ragnarök",      unit: "unidad", price: 49.00,  emoji: "📀", category: "playstation", stock: 20 },
 
-  { id: 14, name: "Agua sin gas",        unit: "600 ml",  price: 0.60, emoji: "💧", category: "bebidas",   stock: 80 },
-  { id: 15, name: "Jugo de naranja",     unit: "1 L",     price: 1.90, emoji: "🧃", category: "bebidas",   stock: 30 },
-  { id: 16, name: "Gaseosa cola",        unit: "1.5 L",   price: 1.75, emoji: "🥤", category: "bebidas",   stock: 36 },
-  { id: 17, name: "Café molido",        unit: "250 g",   price: 3.50, emoji: "☕", category: "bebidas",   stock: 15 },
+  { id: 13, name: "Xbox Series X",            unit: "unidad", price: 499.00, emoji: "🎮", category: "xbox",       stock: 9  },
+  { id: 14, name: "Xbox Series S",            unit: "unidad", price: 299.00, emoji: "🎮", category: "xbox",       stock: 13 },
+  { id: 15, name: "Control Xbox Wireless",    unit: "unidad", price: 59.00,  emoji: "🕹️", category: "xbox",       stock: 24 },
+  { id: 16, name: "Halo Infinite",            unit: "unidad", price: 49.00,  emoji: "📀", category: "xbox",       stock: 18 },
 
-  { id: 18, name: "Papas fritas",        unit: "150 g",   price: 1.20, emoji: "🍟", category: "snacks",    stock: 42 },
-  { id: 19, name: "Galletas dulces",     unit: "paquete", price: 0.85, emoji: "🍪", category: "snacks",    stock: 55 },
-  { id: 20, name: "Chocolate barra",     unit: "unidad",  price: 0.95, emoji: "🍫", category: "snacks",    stock: 38 },
-  { id: 21, name: "Maní salado",         unit: "100 g",   price: 0.70, emoji: "🥜", category: "snacks",    stock: 33 },
+  { id: 17, name: "Control Pro Switch",       unit: "unidad", price: 69.00,  emoji: "🕹️", category: "controles",  stock: 20 },
+  { id: 18, name: "Control PS4 DualShock",    unit: "unidad", price: 49.00,  emoji: "🕹️", category: "controles",  stock: 22 },
+  { id: 19, name: "Control Xbox One",         unit: "unidad", price: 39.00,  emoji: "🕹️", category: "controles",  stock: 26 },
+  { id: 20, name: "Volante para consola",     unit: "unidad", price: 89.00,  emoji: "🏎️", category: "controles",  stock: 10 },
 
-  { id: 22, name: "Detergente líquido",  unit: "1 L",     price: 2.80, emoji: "🧴", category: "aseo",      stock: 20 },
-  { id: 23, name: "Jabón de tocador",    unit: "unidad",  price: 0.65, emoji: "🧼", category: "aseo",      stock: 50 },
-  { id: 24, name: "Papel higiénico",     unit: "4 rollos",price: 2.20, emoji: "🧻", category: "aseo",      stock: 28 },
+  { id: 21, name: "Memory Card 128 GB",       unit: "unidad", price: 19.00,  emoji: "💾", category: "accesorios", stock: 40 },
+  { id: 22, name: "Cable HDMI 2.1",           unit: "unidad", price: 12.00,  emoji: "🔌", category: "accesorios", stock: 45 },
+  { id: 23, name: "Base de carga dual",       unit: "unidad", price: 25.00,  emoji: "🔋", category: "accesorios", stock: 28 },
+  { id: 24, name: "Funda protectora portátil", unit: "unidad", price: 15.00, emoji: "🎒", category: "accesorios", stock: 32 },
 ];
 
 const CATEGORY_LABELS = {
-  frutas: "Frutas y Verduras",
-  lacteos: "Lácteos",
-  panaderia: "Panadería",
-  bebidas: "Bebidas",
-  snacks: "Snacks",
-  aseo: "Aseo del Hogar",
+  retro: "Consolas Retro",
+  nintendo: "Nintendo",
+  playstation: "PlayStation",
+  xbox: "Xbox",
+  controles: "Controles",
+  accesorios: "Accesorios",
 };
 
 // ----- 2. ESTADO -----
@@ -129,14 +128,14 @@ categoryRow.addEventListener("click", (e) => {
 // ----- 7. CARRITO -----
 function loadCart() {
   try {
-    return JSON.parse(localStorage.getItem("minimercado_cart")) || {};
+    return JSON.parse(localStorage.getItem("pixelplay_cart")) || {};
   } catch {
     return {};
   }
 }
 
 function saveCart() {
-  localStorage.setItem("minimercado_cart", JSON.stringify(cart));
+  localStorage.setItem("pixelplay_cart", JSON.stringify(cart));
 }
 
 function addToCart(productId) {
