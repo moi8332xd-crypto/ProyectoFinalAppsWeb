@@ -51,6 +51,33 @@ h1, h2, .brand-title, .cart-summary strong {
 .brand-title { color: var(--market-cream); font-weight: 700; font-size: 1.2rem; }
 .brand-sub { color: var(--market-yellow); font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; }
 
+.page-nav {
+  display: flex;
+  gap: .3rem;
+  flex-wrap: wrap;
+}
+.page-nav-link {
+  color: var(--market-cream);
+  text-decoration: none;
+  font-weight: 500;
+  font-size: .9rem;
+  padding: .45rem .9rem;
+  border-radius: 999px;
+  opacity: .8;
+  transition: all .15s ease;
+}
+.page-nav-link:hover {
+  opacity: 1;
+  background: rgba(255,255,255,.1);
+  color: var(--market-cream);
+}
+.page-nav-link.active {
+  opacity: 1;
+  background: var(--market-yellow);
+  color: var(--market-green-dark);
+  font-weight: 600;
+}
+
 .search-wrap {
   position: relative;
   min-width: 220px;
@@ -93,7 +120,7 @@ h1, h2, .brand-title, .cart-summary strong {
   margin-left: .35rem;
 }
 
-/* =========================================|| HERO  */
+/* ===== HERO ===== */
 .hero {
   background: var(--market-green-dark);
   color: var(--market-cream);
@@ -163,7 +190,7 @@ h1, h2, .brand-title, .cart-summary strong {
   color: var(--market-cream);
 }
 
-/* ===============================||||| PRODUCTOS  */
+/* ===== PRODUCTOS ===== */
 .products-section { padding: 2rem 0 3rem; }
 .result-count { color: #6b6b60; font-size: .9rem; }
 
@@ -238,7 +265,59 @@ h1, h2, .brand-title, .cart-summary strong {
   font-size: 1.05rem;
 }
 
-/* ===========================================|||| CARRITO  */
+/* =========================================Ubicación */
+.location-section { padding: 2.5rem 0 3.5rem; }
+
+.map-card {
+  background: #fff;
+  border-radius: var(--radius-card);
+  padding: .6rem;
+  border: 1px solid rgba(0,0,0,.06);
+  box-shadow: 0 10px 24px rgba(60,13,17,.1);
+  height: 100%;
+}
+.map-card iframe {
+  border-radius: 10px;
+  width: 100%;
+  height: 100%;
+}
+
+.info-card {
+  background: #fff;
+  border-radius: var(--radius-card);
+  padding: 1.6rem;
+  border: 1px solid rgba(0,0,0,.06);
+  box-shadow: 0 10px 24px rgba(60,13,17,.1);
+}
+.info-card .section-label {
+  font-size: 1.15rem;
+  margin-bottom: 1.2rem;
+}
+
+.info-row {
+  display: flex;
+  align-items: flex-start;
+  gap: .8rem;
+  padding: .7rem 0;
+  border-bottom: 1px dashed #e6d9d4;
+}
+.info-row:last-of-type { border-bottom: none; }
+.info-row i {
+  color: var(--market-tomato);
+  font-size: 1.2rem;
+  margin-top: .15rem;
+}
+.info-row strong {
+  display: block;
+  font-size: .9rem;
+}
+.info-row p {
+  margin: 0;
+  color: #6b6b60;
+  font-size: .9rem;
+}
+
+/* ===== CARRITO ===== */
 #cartPanel { width: 380px; }
 .offcanvas-title { color: var(--market-green-dark); }
 
